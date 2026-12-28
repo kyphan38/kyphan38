@@ -1,6 +1,6 @@
 ### Ky Phan
 
-DevOps engineer in Ho Chi Minh City. I work on a payment platform on AWS: safe releases, less manual work, and platform security.
+DevOps engineer in Ho Chi Minh City. I work on a payment platform on AWS.
 
 **Work with:** AWS, Terraform, Packer, Jenkins, GitHub Actions, Docker, HashiCorp Vault, Python, Bash
 
@@ -12,4 +12,4 @@ DevOps engineer in Ho Chi Minh City. I work on a payment platform on AWS: safe r
 - [hodi](https://github.com/kyphan38/hodi): a quiet daily journal that works offline
 - [_shared](https://github.com/kyphan38/_shared): the CI behind these apps. It tests each pull request in a real browser, merges it if everything passes, and writes a report
 
-**Notes:** [arca.kyphan38.com](https://arca.kyphan38.com) · **Contact:** [LinkedIn](https://www.linkedin.com/in/kyphan38)
+**Contact:** [LinkedIn](https://www.linkedin.com/in/kyphan38)
